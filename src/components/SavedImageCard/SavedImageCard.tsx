@@ -31,7 +31,6 @@ export function SavedImageCard({ imageData }: SavedImageCardProps) {
           alignItems="center"
           margin="s4"
           height="auto"
-          backgroundColor="greenLight"
         >
           <Image
             source={imageData.downloadUrl}
