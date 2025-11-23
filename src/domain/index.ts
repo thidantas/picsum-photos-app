@@ -1,2 +1,1 @@
-export * from './Photos/photoTypes'
-export * from './Photos/useCases'
+export * from './Photo'

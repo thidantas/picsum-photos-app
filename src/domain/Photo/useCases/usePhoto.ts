@@ -1,7 +1,8 @@
 import { useEffect, useState } from 'react'
+
+import { usePhotoInfoZustand } from '@services'
 import { photoService } from '../photoService'
 import { PhotoData } from '../photoTypes'
-import { usePhotoInfoZustand } from 'src/services/photoInfo'
 
 export function usePhoto() {
   const { setPhotoId } = usePhotoInfoZustand()
