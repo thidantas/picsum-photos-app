@@ -21,9 +21,7 @@ async function getList({
 }
 
 async function getPhotoInfo(id: string): Promise<PhotoDataAPI> {
-  const response = await api.get<PhotoDataAPI>(
-    `https://picsum.photos/id/${id}/info`
-  )
+  const response = await api.get<PhotoDataAPI>(`id/${id}/info`)
 
   return response.data
 }
