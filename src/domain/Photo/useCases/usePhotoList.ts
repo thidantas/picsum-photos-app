@@ -34,9 +34,10 @@ export function usePhotoList() {
     try {
       setLoading(true)
       setError(null)
-      nextPage()
 
       const { data } = await photoService.getList(page)
+
+      nextPage()
 
       setPhotoList(() => {
         const newData = data.filter(newItem => {
